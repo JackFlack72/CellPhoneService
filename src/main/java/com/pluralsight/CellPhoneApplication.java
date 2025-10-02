@@ -28,12 +28,10 @@ public class CellPhoneApplication {
         System.out.println("Who is the owner of the phone? ");
         cellPhone2.setOwner(scanner.nextLine());
 
-        CellPhone cellPhone3 = new CellPhone();
+        cellPhone2.dial("855-555-2222");
 
-        cellPhone3.dial("855-555-2222");
+        CellPhone cellPhone3 = new CellPhone("1234", "iPhone4", "Sprint", "012-345-6789", "John Doe");
 
-        CellPhone cellPhone4 = new CellPhone("1234", "iPhone4", "Sprint", "012-345-6789", "John Doe");
-
-        System.out.println(cellPhone4);
+        System.out.println(cellPhone3);
     }
 }

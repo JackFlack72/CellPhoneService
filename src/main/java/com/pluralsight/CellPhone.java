@@ -7,12 +7,20 @@ public class CellPhone {
     private String phoneNumber;
     private String owner;
 
-    public CellPhone(String serialNumber, String model, String carrier, String phoneNumber, String owner) {
+    public CellPhone() {
         this.serialNumber = "";
         this.model = "";
         this.carrier = "";
         this.phoneNumber = "";
         this.owner = "";
+    }
+
+    public CellPhone(String serialNumber, String model, String carrier, String phoneNumber, String owner) {
+        this.serialNumber = serialNumber;
+        this.model = model;
+        this.carrier = carrier;
+        this.phoneNumber = phoneNumber;
+        this.owner = owner;
     }
 
     public String getSerialNumber() {
@@ -53,5 +61,13 @@ public class CellPhone {
 
     public void setOwner(String owner) {
         this.owner = owner;
+    }
+
+    public void display() {
+        System.out.println(this.getSerialNumber()+" "+this.getModel()+" "+this.getCarrier()+" "+this.getPhoneNumber()+" "+this.getOwner());
+    }
+
+    public void dial(String phoneNumber) {
+        System.out.println(this.getOwner()+"'s phone is calling "+phoneNumber);
     }
 }
